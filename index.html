@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Explore Maharashtra - discover forts, temples, beaches, hill stations, wildlife, food, and festivals." />
+    <title>Explore Maharashtra</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="" />
+    <link rel="stylesheet" href="assets/css/styles.css" />
+  </head>
+  <body>
+    <header class="hero">
+      <nav class="nav container">
+        <a class="brand" href="index.html">Explore Maharashtra</a>
+        <div class="nav-links">
+          <a href="destinations.html">Destinations</a>
+          <a href="categories.html">Categories</a>
+          <a href="districts.html">Districts</a>
+          <a href="#favorites">Favorites</a>
+          <button id="themeToggle" class="theme-toggle">🌙</button>
+        </div>
+      </nav>
+      <div class="hero-content container">
+        <div>
+          <p class="eyebrow">Travel. Discover. Experience</p>
+          <h1>Discover Maharashtra Beyond the Ordinary</h1>
+          <p>From cliffside forts and sacred temples to beaches, waterfalls, food trails, and wildlife escapes.</p>
+          <div class="hero-actions">
+            <a href="destinations.html" class="btn btn-primary">Explore Places</a>
+            <a href="#map" class="btn btn-secondary">View Map</a>
+          </div>
+        </div>
+        <div class="hero-card">
+          <input id="searchInput" type="text" placeholder="Search destinations, districts, food, festivals..." />
+          <div id="searchResults" class="search-results"></div>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="container section">
+        <div class="section-title">
+          <p class="eyebrow">Overview</p>
+          <h2>Why Maharashtra Captivates Every Traveler</h2>
+        </div>
+        <div class="stats-grid">
+          <div class="stat-card"><strong id="destinationsCount">0</strong><span>Destinations</span></div>
+          <div class="stat-card"><strong id="districtsCount">0</strong><span>Districts</span></div>
+          <div class="stat-card"><strong id="categoriesCount">0</strong><span>Categories</span></div>
+          <div class="stat-card"><strong id="foodCount">0</strong><span>Food Places</span></div>
+        </div>
+      </section>
+
+      <section class="container section">
+        <div class="section-title">
+          <p class="eyebrow">Featured</p>
+          <h2>Popular Places to Visit</h2>
+        </div>
+        <div id="featuredPlaces" class="card-grid"></div>
+      </section>
+
+      <section id="map" class="container section">
+        <div class="section-title">
+          <p class="eyebrow">Interactive Map</p>
+          <h2>Explore the State at a Glance</h2>
+        </div>
+        <div id="mapView" class="map-view"></div>
+      </section>
+
+      <section class="container section" id="favorites">
+        <div class="section-title">
+          <p class="eyebrow">Saved</p>
+          <h2>Your Favorite Destinations</h2>
+        </div>
+        <div id="favoritesList" class="card-grid"></div>
+      </section>
+    </main>
+
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+    <script src="assets/js/app.js"></script>
+  </body>
+</html>
